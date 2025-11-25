@@ -1,0 +1,19 @@
+# Build and IDE files
+/build/
+/target/
+.classpath
+.project
+.settings/
+
+# Maven
+/dependency-reduced-pom.xml
+
+# Jetty/IDE
+.idea/
+
+# OS files
+Thumbs.db
+*.log
+
+# Java/.class
+*.class
